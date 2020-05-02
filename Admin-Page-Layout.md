@@ -35,4 +35,8 @@ Found at /admin and deeper. Endpoint pages will link to a sub page with their de
   * [id]
 
 * reports
+
+* files
+  * images
+  * music
   
