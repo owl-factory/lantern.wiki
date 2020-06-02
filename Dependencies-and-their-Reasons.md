@@ -12,6 +12,7 @@
 * react - adds React to the platform
 * react-apollo - adds inter-connectivity between React and Apollo
 * react-dom - Requirement for React to function
+* nookies - Managing cookies across client and server for auth
 
 # Development Dependencies
 * @types/enzyme - adds types for Enzyme
