@@ -64,3 +64,5 @@ Content used in games that may be edited, such as characters, treasures, and so 
 
 # Assets
 All non-text content used in games, such as images, music, maps, and so on. All uploaded content owned by players is used to calculate their total storage usage. 
+- `name` - the name of the asset. By default it is the uploaded filename
+- `assetType` - the type of asset. Includes images, audio, etc.
