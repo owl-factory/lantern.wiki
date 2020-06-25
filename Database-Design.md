@@ -34,18 +34,26 @@ All of the content used in and for a campaign. Campaigns are usually created fro
 - `name` - the name of the campaign. For example, `The Endless Sea - Balance`.
 - `ownerID` - the id of the creator of the campaign. 
 - `isPlayable` - boolean. True if this is created by a player. False if this is a pre-made campaign, such as Lost Mines of Phandelver. 
-- `players` - an array of player ids of who is allowed to view and enter into this campaign
+- `players` - a dictionary of player ids of who is allowed to view and enter into this campaign, containing additional information as to what the players can access
+  - `modules` - a per-player array of modules that they have access to
+  - `content` - content visible only to the player in the campaign compendium. It may be published to campaign's root content
+  - `notes` - a 
 - `gms` - an array of player ids of who is given GM privileges in this campaign. 
-- 
+- `gamesystemID` - the id of the gamesystem being used for this campaign
+- `modules` - allowed modules. By default the modules owned by the GM. 
+- `playerModules` - a dictionary of player ids and their
 
 # Content
 Content used in a module for a gamesystem. These can be cloned. 
 - `name` - the name of the content
 - `key` - the public-facing key used in urls, such as `fireball`. A longer url would look like `/dnd-5e/spells/fireball`.
 - `ownerID` - the owner of this content, if created by a player. A url for this would look similar to `/dnd-5e/spells/waals/fireball`.
+- `originID` - the id of the content that this content was cloned from, if any. Null if original.
 - `contentType` - the type of content this is. For example, spell or action.
-- `modules` - an array of modules that this belongs to, such as Lost Mines of Phandelver and SRB. 
+- `modules` - an array of modules that this belongs to, such as Lost Mines of Phandelver and SRB. Null if this is player created 
 - `fields` - a dictionary of fields and their values, as defined by ContentType `fields`.
+- `isPublic` - boolean. True if anyone can view. Default false.
+- `sharedWith` - a list of user ids this content is visible to. 
 
 # ContentTypes
 A descriptor of a specific type of content, such as what goes into a spell or an action. 
@@ -54,13 +62,39 @@ A descriptor of a specific type of content, such as what goes into a spell or an
 - `description` - a description of the content type and what it is supposed to do
 - `gamesystemID` - the id of the gamesystem this belongs to
 - `fields` - a dictionary containing fields used to describe the particular type of content. 
-- `display` - an array of dictionaries indicating how content of this type should be rendered. 
+- `layout` - an array of dictionaries indicating how content of this type should be rendered. 
 
 # ContentTypeFields 
 A possible means of storing field information regarding the contentType fields. **Do we want this?**
 
 # Entities
-Content used in games that may be edited, such as characters, treasures, and so on. 
+Content used in games that may be edited, such as characters, treasure chests, carts, and so on.
+- `name` - the name of the entity.  
+- `gamesystemID` - the id of the gamesystem this entity belongs to
+- `agnosticEntityType` - the system agnostic entity type this is, such as `character` or `npc` in a system-agnostic sense.
+- `entityTypeID` - the type of entity this is, such as `character` or `npc`, for a specific game. 
+- `entityLayoutID` - the layout used 
+- `layout` - the entity layout if using a custom, non-saved layout.
+
+# AgnosticEntityTypes
+System agnostic entity types that allow for linking entity types together across different games, such as characters from D&D 5e and Pathfinder, for easier organization
+- `name` - the name of the entity type, such as `Character`
+- `key` - the public-facing key used in urls. For example, `/user/waals/characters/`
+- `description` - a description of what this entity type is. May be overwritten by the entity type description. 
+
+# EntityTypes
+System-specific entity types for describing what this type of entity should possess in-game. 
+- `name` - the name of the entity type
+- `key` - the public-facing key used in urls for gamesystem specific entities. For example, `/user/waals/dnd-5e/player-characters`.
+- `gamesystemID` - the id of the gamesystem that this entity belongs to. 
+- `fields` - a dictionary of fields used to describe the information this entity will have. 
+
+# EntityLayouts
+Layout information for an entity type for a specific game. In practice this can be different character sheets, from custom sheets to accessible sheets. 
+- `name` - the name of the entity layout
+- `description` - a brief description of the layout, if any. 
+- `entityTypeID` - the id of the entity type this layout belongs to.
+- `layout` - an array of dictionaries describing how the fields of this entity type should be displayed. 
 
 # Assets
 All non-text content used in games, such as images, music, maps, and so on. All uploaded content owned by players is used to calculate their total storage usage. 
