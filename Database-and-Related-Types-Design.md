@@ -1,7 +1,7 @@
 # Database Designs
 ## Common Fields
 Fields inherited by all tables
-- `isActive` - boolean. If true, this is marked as a currently active entry and visible to the public. Default true.
+- `isActive` - boolean. If true, this is marked as a currently active entry and visible and usable to the public. Default true.
 - `createdBy` - the id of the user to create the entry
 - `editedBy` - the id of the user to edit the entry
 - `deletedBy` - the id of the user to delete this entry
