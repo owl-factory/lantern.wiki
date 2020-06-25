@@ -1,8 +1,9 @@
 # Common Fields
 Fields inherited by all tables
 - `isActive` - boolean. If true, this is marked as a currently active entry and visible to the public. Default true.
-- `createdBy` - the id of the admin to create the entry
-- `editedBy` - the id of the admin to edit the entry
+- `createdBy` - the id of the user to create the entry
+- `editedBy` - the id of the user to edit the entry
+- `deletedBy` - the id of the user to delete this entry
 - `createdAt` - the datetime the entry was first created
 - `editedAt` - the datetime the entry was last edited
 - `deletedAt` - the datetime the entry deleted
@@ -37,11 +38,9 @@ All of the content used in and for a campaign. Campaigns are usually created fro
 - `players` - a dictionary of player ids of who is allowed to view and enter into this campaign, containing additional information as to what the players can access
   - `modules` - a per-player array of modules that they have access to
   - `content` - content visible only to the player in the campaign compendium. It may be published to campaign's root content
-  - `notes` - a 
 - `gms` - an array of player ids of who is given GM privileges in this campaign. 
 - `gamesystemID` - the id of the gamesystem being used for this campaign
 - `modules` - allowed modules. By default the modules owned by the GM. 
-- `playerModules` - a dictionary of player ids and their
 
 # Content
 Content used in a module for a gamesystem. These can be cloned. 
@@ -63,6 +62,13 @@ A descriptor of a specific type of content, such as what goes into a spell or an
 - `gamesystemID` - the id of the gamesystem this belongs to
 - `fields` - a dictionary containing fields used to describe the particular type of content. 
 - `layout` - an array of dictionaries indicating how content of this type should be rendered. 
+
+# LayoutItems
+An item describing a generic component that may be used in a layout, including what fields it should be given. 
+- `name` - the name of the layout item as displayed for use.
+- `component` - the component key indicating what component this uses
+- `variables` - an array of dictionaries describing fields that can be filled in. Includes the name of the variable, a brief description, the required type, and a default value. 
+- `stylingTags` - an array of fields that may be given additional styling
 
 # ContentTypeFields 
 A possible means of storing field information regarding the contentType fields. **Do we want this?**
@@ -100,3 +106,13 @@ Layout information for an entity type for a specific game. In practice this can 
 All non-text content used in games, such as images, music, maps, and so on. All uploaded content owned by players is used to calculate their total storage usage. 
 - `name` - the name of the asset. By default it is the uploaded filename
 - `assetType` - the type of asset. Includes images, audio, etc.
+
+# Non-Database Structures
+Definitions of structures that exist but aren't tables in the database
+
+## Layout
+A single layout item for use in layouts arrays
+- `layoutItemID` - the type of layout item to use. 
+- `variableValues` - an array of static strings or references to variables. 
+- `sizing` - a dictionary containing numeric values for `xs`, `sm`, `md`, `lg`, `xl` used in bootstrap. Any or all of these may be left blank. 
+- `styling` - a dictionary of strings referencing stylingTags in the layoutItem table. 
