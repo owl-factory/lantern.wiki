@@ -14,6 +14,7 @@ The umbrella entry for a gamesystem, such as D&D 5e
 - `name` - the public-facing name for the game system (for example, `Dungeons and Dragons 5e`).
 - `key` - the public-facing key used for urls. For example, `dnd-5e`. 
 - `description` - a description of the gamesystem for anyone reading about it
+- `isUserCreated` - boolean. True if created by a player, false if created by an admin
 - `ownerID` - the owner of the gamesystem. Null if created in the admin section
 - `modules` - an array of module ids that compose the gamesystem. For example, the SRB, Lost Mines of Phandelver, Xanathar's, etc.
 - `defaultModule` - the default module that contains resources for players who own this gamesystem. For example, the SRB in 5e. 
