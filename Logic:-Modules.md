@@ -26,3 +26,6 @@ Content may be created as normal, though on save it is marked with the specific 
 ### Entities
 Similar to content, entities are created as normal (see Logic: Entities). On save, it is marked with the module it was created for and setting the `isPurchasable` field to match the module. It is not owned by anyone, having been created by an administrator. 
 
+## Editing
+
+## Deleting
