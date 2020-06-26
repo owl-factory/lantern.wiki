@@ -59,10 +59,17 @@ Content used in a module for a gamesystem. These can be cloned.
 - `isPublic` - boolean. True if anyone can view. Default false.
 - `sharedWith` - a list of user ids this content is visible to. 
 
+## AgnosticContentTypes
+A system-agnostic means of categorizing content, such as when someone is attempting to search or perusing through their created content. 
+- `name` - the name of the agnostic content type
+- `key` - the public-facing key used in urls, such as `spells`. This may be overridden by the contentType. 
+- `description` - a description of the agnostic content type and perhaps examples of what it should cover. 
+
 ## ContentTypes
 A descriptor of a specific type of content, such as what goes into a spell or an action. 
 - `name` - the name of the content type
 - `key` - the public-facing key used in urls, such as `spells`. A longer url would look similar to `/dnd-5e/spells`.
+- `agnosticContentTypeID` - an id of the agnosticContentType, if any, to allow for grouping of similar content
 - `description` - a description of the content type and what it is supposed to do
 - `gamesystemID` - the id of the gamesystem this belongs to
 - `fields` - a dictionary containing fields used to describe the particular type of content. 
