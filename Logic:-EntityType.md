@@ -24,7 +24,7 @@ A default layout is created on creation. This may be edited freely. New layouts 
 ### Sub- and Super-sets
 An entity type may be a sub- or super-set of another entity type. This is used to safely upgrade one entity from one type to another, such as creating a player character from an NPC. This can be initiated from 
 
-***TODO - hash out the best way of handling this. Do we want OO style where x inherits y? This seems a complicated problem and should be hashed out more. For example, what happens when a sub-set adds a new variable? What happens when a sub-set wants to have a variable from a super-set? And so on***
+***TODO - hash out the best way of handling this. Do we want OO style where x inherits y? This seems a complicated problem and should be hashed out more. For example, what happens when a sub-set adds a new variable? What happens when a sub-set wants to have a variable from a super-set? And so on. Translations should also be possible, such as in the case of Monster of the Week where different character types can and should be different entities, but a player might wish to respec between them***
 
 ## Editing
 The entityType may be edited at any time. The name, key, agnosticEntityType, description, fields, and layout may be changed, though the key and agnosticEntityType should be done so with caution as they will interfere with SEO.
