@@ -21,7 +21,7 @@ The umbrella entry for a gamesystem, such as D&D 5e
 - `contentTypes` - a collection of the different content types used by the gamesystem. For example, spells, languages, items, etc.
 - `isPublished` - boolean. If true, this is available to view by players. Default false.
 - `isPurchasable` - boolean. If true, certain information is viewable but not usable in-game unless the GM or current player has bought the module.
-- `gamesystemStylesheet` - the stylesheet to be used for rendering the campaign, content, and entities in a consistent manner. 
+- `defaultTheme` - the default theme to be used for rendering the campaign, content, and entities in a consistent manner. This may be overridden on a per-campaign basis 
 
 ## Modules
 A single module of rules and content for a single gamesystem, such as the SRB, Lost Mines of Phandelver, or Xanathar's Guide. 
@@ -45,6 +45,7 @@ All of the content used in and for a campaign. Campaigns are usually created fro
 - `gamesystemID` - the id of the gamesystem being used for this campaign
 - `modules` - allowed modules. By default the modules owned by the GM. 
 - `content` - any content created by the GM or players that is put into a public space within the campaign. 
+- `theme` - the theme to be used for rendering the content, entities, and other campaign details
 
 ## Content
 Content used in a module for a gamesystem. These can be cloned. 
@@ -120,6 +121,17 @@ All non-text content used in games, such as images, music, maps, and so on. All 
 - `firstName` - the user's first name
 - `lastName` - the user's last name
 - `storageUsedInBytes` - the total amount of storage used by a user's assets in bytes. 
+
+## Themes
+Themes are admin-created stylesheets that will be applied to content, entities, and campaigns for a gamesystem. 
+- `name` - the name of the theme
+- `description` - a description of the theme
+- `primaryColor` - the primary theme color
+- `secondaryColor` - the secondary theme color
+- `tertiaryColor` - the tertiary theme color
+- `backgroundColor` - the background theme color
+- `rawSCSS` - the raw SCSS supplied by the user. It will be compiled down to CSS using the color variables.
+- `themeLocation` - the location of the compiled CSS theme
 
 # Non-Database Structures
 Definitions of structures that exist but aren't tables in the database
