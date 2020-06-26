@@ -107,6 +107,9 @@ System-specific entity types for describing what this type of entity should poss
 - `key` - the public-facing key used in urls for gamesystem specific entities. For example, `/user/waals/dnd-5e/player-characters`.
 - `gamesystemID` - the id of the gamesystem that this entity belongs to. 
 - `fields` - a dictionary of fields used to describe the information this entity will have. 
+- `defaultEntityLayoutID` - the default layout used for rendering this entity type
+- `supersetOf` - an array of entityTypeIDs for this gamesystem which indicate which entityTypes have some or all of the fields of this current entityType for conversion purposes
+- `subsetOf` - an array of entityTypeIds for this gamesystem which indicate which entityTypes this entityType may be converted up to without issue
 
 ## EntityLayouts
 Layout information for an entity type for a specific game. In practice this can be different character sheets, from custom sheets to accessible sheets. 
