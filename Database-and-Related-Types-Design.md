@@ -36,7 +36,9 @@ A single module of rules and content for a single gamesystem, such as the SRB, L
 ## Campaigns
 All of the content used in and for a campaign. Campaigns are usually created from scratch and will start blank, but campaigns may be included as part of a module and may be cloned to a new campaign, coming pre-installed with all of the NPCs, maps, and other resources and content used. 
 - `name` - the name of the campaign. For example, `The Endless Sea - Balance`.
-- `ownerID` - the id of the creator of the campaign. 
+- `ownerID` - the id of the creator of the campaign.
+- `moduleID` - the module this campaign originally belongs to (if it was cloned). 
+- `isPurchasable` - boolean. True if this is part of a purchasable module. If true, it cannot be viewed in-depth unless the moduleID is in the collection of what the player owns, with the exception of if this campaign is cloned by a player who does own it. 
 - `isPlayable` - boolean. True if this is created by a player. False if this is a pre-made campaign, such as Lost Mines of Phandelver. 
 - `players` - a dictionary of player ids of who is allowed to view and enter into this campaign, containing additional information as to what the players can access
   - `modules` - a per-player array of modules that they have access to
@@ -54,7 +56,8 @@ Content used in a module for a gamesystem. These can be cloned.
 - `ownerID` - the owner of this content, if created by a player. A url for this would look similar to `/dnd-5e/spells/waals/fireball`.
 - `originID` - the id of the content that this content was cloned from, if any. Null if original.
 - `contentType` - the type of content this is. For example, spell or action.
-- `modules` - an array of modules that this belongs to, such as Lost Mines of Phandelver and SRB. Null if this is player created 
+- `moduleID` - the module this content belongs to. Null if player-created.
+- `isPurchasable` - boolean. If true, this cannot be viewed in-depth unless the current player owns the module. 
 - `fields` - a dictionary of fields and their values, as defined by ContentType `fields`.
 - `isPublic` - boolean. True if anyone can view. Default false.
 - `sharedWith` - a list of user ids this content is visible to. 
@@ -94,6 +97,11 @@ Content used in games that may be edited, such as characters, treasure chests, c
 - `entityLayoutID` - the layout used 
 - `layout` - the entity layout if using a custom, non-saved layout.
 - `data` - a dictionary of keys linking up with the fields defined in the associated entity type containing the data for the entity. 
+- `moduleID` - the module this entity belongs to. Null if player-created outside of a gamesystem.
+- `isPurchasable` - boolean. If true, the entity may not be viewed in-depth unless the module is owned by the player
+- `sharedWith` - an array of ids that this entity is shared with. Players this is shared with may view it freely. 
+- `campaignID` - the id of the campaign this entity is currently a part of. Players in the same game with correct permissions may view or edit this entity out of game. Null if a module entity.
+- `permissions` - a collection of player ids and the level of access they have. Null if a module entity.
 
 ## AgnosticEntityTypes
 System agnostic entity types that allow for linking entity types together across different games, such as characters from D&D 5e and Pathfinder, for easier organization
