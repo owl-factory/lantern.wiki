@@ -16,9 +16,7 @@ The umbrella entry for a gamesystem, such as D&D 5e
 - `description` - a description of the gamesystem for anyone reading about it
 - `isUserCreated` - boolean. True if created by a player, false if created by an admin
 - `ownerID` - the owner of the gamesystem. Null if created in the admin section
-- `modules` - an array of module ids that compose the gamesystem. For example, the SRB, Lost Mines of Phandelver, Xanathar's, etc.
 - `defaultModule` - the default module that contains resources for players who own this gamesystem. For example, the SRB in 5e. 
-- `contentTypes` - a collection of the different content types used by the gamesystem. For example, spells, languages, items, etc.
 - `isPublished` - boolean. If true, this is available to view by players. Default false.
 - `isPurchasable` - boolean. If true, certain information is viewable but not usable in-game unless the GM or current player has bought the module.
 - `defaultTheme` - the default theme to be used for rendering the campaign, content, and entities in a consistent manner. This may be overridden on a per-campaign basis 
