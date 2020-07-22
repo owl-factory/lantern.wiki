@@ -27,10 +27,13 @@ Certain kinds of Content Type will allow for the creation of a new NPC from scra
 This will initially allow for only humanoid characters, but future additions may allow for other creatures, such as changing the scales, teeth, color, and spikes of a dragon.
 
 ## Map Maker
-The map-maker system will be a two-part system split into two discrete 
+The map-maker system will be a two-part system. The first will be a method of general room mapping
 
 ## D&D Beyond Character Sheet Import
 Allow for users to easily import their D&D Beyond character sheet into Reroll without any overhead. 
 
 ## API
-Create an API for users to 
+Create an API for users to access their character sheet, content, and other entities.
+
+### Avrae Connection
+Communicate with the devs and implement an API connection with the Avrae Discord bot for getting characters to the bot. 
