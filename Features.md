@@ -7,6 +7,8 @@ The sprite-based token creator is envisioned as a two-part system that creates b
 
 Three to five sprites will be rendered, depending on the format of sprites that we go with. In all cases, a collapsed, unconscious sprite will be created. The two formats are RPG-style, where a character faces in one of the four cardinal directions; and Fire Emblem-style, where a character faces in the four diagonals: front-left, front-right, back-left, and back-right. The two back options are optional.
 
+The tiles will be 64x64 squares. 
+
 ### Component-based Sprites
 Component-based sprites take individual pieces of clothing and breaks them up into component parts. A dress would become a skirt, a top, and a right and left sleeve, for example. Additional pieces may be overlaid for increasing complexity of clothing while maintaining character freedom. 
 
@@ -27,7 +29,7 @@ Certain kinds of Content Type will allow for the creation of a new NPC from scra
 This will initially allow for only humanoid characters, but future additions may allow for other creatures, such as changing the scales, teeth, color, and spikes of a dragon.
 
 ## Map Maker
-The map-maker system will be a two-part system. The first will be a method of general room mapping
+The map-maker system will be system split into two parts: a grid-based
 
 ## D&D Beyond Character Sheet Import
 Allow for users to easily import their D&D Beyond character sheet into Reroll without any overhead. 
@@ -37,3 +39,6 @@ Create an API for users to access their character sheet, content, and other enti
 
 ### Avrae Connection
 Communicate with the devs and implement an API connection with the Avrae Discord bot for getting characters to the bot. 
+
+## Store
+A store for officially published content, content that may be sold, and community content
