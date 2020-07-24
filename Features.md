@@ -1,7 +1,35 @@
 # Phase One
+Phase one boils down to the core features that are required for someone to use only our toolkit and be able to play a successful tabletop roleplaying game, with the benchmark being set for D&D with our group of friends. 
+
 ## Comprehensive Markdown WYSIWYG Editor
 
+## User Library
+A user will have access to their library of content that they'll be able to look through delineated by game systems, then modules (which will include custom content). 
+
+## User Asset Management
+### Easy Organization
+
+## Virtual Tabletop
+### Peer-to-Peer Server
+### Dice Rolling
+### Maps
+
+
+
 # Phase Two
+Phase two is more tooling to make the life of a GM or player easier. 
+
+## Virtual Tabletop
+### Entity Interaction
+People who have certain access to an entity may trade, buy, or sell items between one another by dragging and dropping that item from one sheet to another.
+
+* Buying and selling goods from traders
+* Giving items to another player
+* Looting a chest
+
+### Sandbox
+A single user variation of a 
+
 ## Sprite-based Token Creator
 The sprite-based token creator is envisioned as a two-part system that creates both a set of sprites for representing characters within the game board as well as a non-pixel art 3/4 headshot of that character. The inspiration is taken from the RPG Maker's own character creator, but with a higher degree of flexibility in sizes, appearance, ancestry, and more while additionally streamlining the process of taking that token and profile and place it into a game.
 
