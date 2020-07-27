@@ -2,6 +2,8 @@
 ## Overview
 Modules are collections of content, entities, campaigns, assets, and any other resources that may be packages together and optionally sold to players. Examples of modules include D&D 5e's SRB, the Monster Manual, or Lost Mines of Phandelver. Modules may be free, such as the SRB, or purchasable. 
 
+Content, entities, and other rules do not necessarily belong to a module, such as when a user creates custom content. The creation of a module is needless overhead and should be avoided in this case, unless a player specifically creates a custom module for that game system. 
+
 ## Creating
 A default module is created when a new gamesystem is created. By default, the name will be `Core [Gamesystem Name]`. 
 
