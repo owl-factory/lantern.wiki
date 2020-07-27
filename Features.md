@@ -8,6 +8,8 @@ A user will have access to their library of content that they'll be able to look
 
 ## User Asset Management
 ### Easy Organization
+### Tokenize
+Users will be able to take image assets that they own or have access to and create a token of it. The tokenizing process will open up the image and give the user control to select the square area that they wish to capture into a token, additionally selecting the shape (square, circular, oval) and the sort of border (color, shape). The token will then be exported out into a new image. Additionally, Token configurations for shape and border settings should be savable. 
 
 ## Virtual Tabletop
 ### Peer-to-Peer Server
