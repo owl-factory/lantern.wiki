@@ -1,6 +1,26 @@
 # Phase One
 Phase one boils down to the core features that are required for someone to use only our toolkit and be able to play a successful tabletop roleplaying game, with the benchmark being set for D&D with our group of friends. 
 
+## Administration & Data Entry Section
+A section of the site devoted solely to specific, pre-approved used who act as data entry and management for the whole of the webapp. The functionality of this site is limited to those who have both approval as administrators as well as the specific permissions of that area of the webapp. For example, data entry accounts will not be able to affect users. 
+
+Data entry may further be limited in that those creating stuff would be limited to the items they create or that their group creates. 
+
+### Game System Entry and Management
+
+### Module Entry and Management
+
+### User Management
+
+### Group Management
+
+## Security
+Both the administration section and the player sections will require a heavy amount of security to prevent the viewing and editing of data.
+
+### Group Security
+Groups would be a collection of users with specific permissions. One example of a group would be "Data Entry", which when assigned to users grants them the ability to view and edit game systems, modules, and content. A "Full Access" group would give full permissions to everything, and would save on difficulties of creating exact permissions for each user. 
+
+
 ## Comprehensive Markdown WYSIWYG Editor
 
 ## User Library
