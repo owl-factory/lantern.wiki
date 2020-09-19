@@ -3,7 +3,7 @@
 Fields inherited by all tables
 - `name` - the name of the document.
 - `alias` - a url-safe alias to use in urls in place of the ids. 
-- `isActive` - boolean. If true, this is marked as a currently active entry and visible and usable to the public. Default true.
+- `ownerID` - the owner of document 
 - `createdBy` - the id of the user to create the entry
 - `editedBy` - the id of the user to edit the entry
 - `deletedBy` - the id of the user to delete this entry
@@ -15,19 +15,14 @@ Fields inherited by all tables
 The umbrella entry for a gamesystem, such as D&D 5e
 - `description` - a description of the gamesystem for anyone reading about it
 - `isUserCreated` - boolean. True if created by a player, false if created by an admin
-- `ownerID` - the owner of the gamesystem. Null if created in the admin section
-- `defaultModule` - the default module that contains resources for players who own this gamesystem. For example, the SRB in 5e. 
+- `defaultModuleID` - the default module that contains resources for players who own this gamesystem. For example, the SRB in 5e. 
 - `isPublished` - boolean. If true, this is available to view by players. Default false.
-- `isPurchasable` - boolean. If true, certain information is viewable but not usable in-game unless the GM or current player has bought the module.
-- `defaultTheme` - the default theme to be used for rendering the campaign, content, and entities in a consistent manner. This may be overridden on a per-campaign basis 
+- `defaultThemeID` - the default theme to be used for rendering the campaign, content, and entities in a consistent manner. This may be overridden on a per-campaign basis 
 
 ## Modules
 A single module of rules and content for a single gamesystem, such as the SRB, Lost Mines of Phandelver, or Xanathar's Guide. 
-- `name` - the publicly displayed name for the module. For example, `Lost Mines of Phandelver`.
-- `key` - the public-facing key used for urls. For example, `lost-mines`. 
 - `description` - the public facing description used for informing players what is in the module
 - `gamesystemID - the id of the gamesystem this module is a part of
-- `ownerID` - the owner of the module if custom created. Null if created in the admin section
 - `isPublished` - boolean. If true, this is available to view by players. Default false.
 - `isPurchasable` - boolean. If true, certain information is viewable but not usable in-game unless the GM or current players has bought the module. 
 
