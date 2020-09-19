@@ -1,6 +1,8 @@
 # Database Designs
 ## Common Fields
 Fields inherited by all tables
+- `name` - the name of the document.
+- `alias` - a url-safe alias to use in urls in place of the ids. 
 - `isActive` - boolean. If true, this is marked as a currently active entry and visible and usable to the public. Default true.
 - `createdBy` - the id of the user to create the entry
 - `editedBy` - the id of the user to edit the entry
@@ -11,8 +13,6 @@ Fields inherited by all tables
 
 ## Gamesystems
 The umbrella entry for a gamesystem, such as D&D 5e
-- `name` - the public-facing name for the game system (for example, `Dungeons and Dragons 5e`).
-- `key` - the public-facing key used for urls. For example, `dnd-5e`. 
 - `description` - a description of the gamesystem for anyone reading about it
 - `isUserCreated` - boolean. True if created by a player, false if created by an admin
 - `ownerID` - the owner of the gamesystem. Null if created in the admin section
