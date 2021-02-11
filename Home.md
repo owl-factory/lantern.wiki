@@ -1,1 +1,1 @@
-Welcome to the reroll wiki!
+Welcome to the Reroll wiki!
